@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp)",
+      "Bash(claude doctor)",
+      "Bash(claude mcp list)",
+      "Bash(claude mcp add:*)",
+      "WebSearch",
+      "Bash(claude mcp get:*)",
+      "Bash(curl:*)"
+    ]
+  }
+}

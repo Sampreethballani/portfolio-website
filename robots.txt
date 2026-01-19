@@ -1,0 +1,7 @@
+# robots.txt for B.Sampreeth's Portfolio
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://sampreethballani.github.io/portfolio/sitemap.xml
